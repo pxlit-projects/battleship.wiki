@@ -70,7 +70,7 @@ fetch(url,
   headers:{
     'Accept':'application/json',
     'Content-Type':'application/json',
-    'Authorization':'Bearer' + sessionStorage.getItem("token")
+    'Authorization':'Bearer ' + sessionStorage.getItem("token")
   }
 })
 ```
