@@ -39,7 +39,7 @@ Na afloop van het spel wordt de speler terug gebracht naar het hoofdscherm met d
 
 ## <a name="minimalevereisten"></a>Minimale vereisten
 
-We geven een overzicht van de minimale vereisten voor dit project. Als deze minimale vereisten aanwezig zijn bij de [eindpresentatie](#eindpresentatie) leveren ze 14 punten op. 3 punten hiervan zijn al te verdienen tijdens de [tussentijdse deadlines](#opvolging).
+We geven een overzicht van de minimale vereisten voor dit project. Als deze minimale vereisten aanwezig zijn bij de [eindpresentatie](#eindpresentatie) leveren ze 14 punten op voor een team met 4 leden. 3 punten hiervan zijn al te verdienen tijdens de [tussentijdse deadlines](#opvolging).
 
 * Registratie van nieuwe gebruiker
 * Inloggen met bestaande gebruiker
@@ -72,6 +72,12 @@ We geven enkele ideeën, maar jullie zijn zeker vrij om - in samenspraak met de 
 * Eigen ideeën: te bespreken met lectoren
 
 Overleg telkens even met een vaklector voor je extra, alternatieve spelregels implementeert, zodat het duidelijk is wat de bedoeling is en jullie de juiste aanpassingen doen.
+
+### Wat met kleinere of grotere teams?
+Als het team niet uit 4 personen bestaat dan is de puntenverdeling als volgt:
+* 2 leden: de minimale vereisten leveren 20 punten op.
+* 3 leden: de minimale vereisten leveren 17 punten op. De 3 overige punten kunnen met extra's verdiend worden.
+* 5 leden: de minimale vereisten leveren 11 punten op. De 9 overige punten kunnen met extra's verdiend worden.
 
 ## Projectverloop
 
