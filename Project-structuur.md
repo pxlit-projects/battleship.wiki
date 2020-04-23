@@ -101,7 +101,7 @@ _GameInfo_ bevat de volgende informatie:
 * OpponentGrid: informatie over de _Grid_ van de tegenstander.
 * SunkenOpponentShips: een lijst van de gezonken schepen van de tegenstander.
 
-Aan de classes _GameInfo_, _GridInfo_ en _ShipInfo_ hoef je niets meer te doen.
+Aan de classes _GameInfo_ en _GridInfo_ hoef je niets meer te doen. In de class _ShipInfo_ moet je de constructor aanvullen.
 Waar je wel nog aan moet werken zijn de bijhorende _Factory_ classes: _GameInfoFactory_, _GridInfoFactory_ en _ShipInfoFactory_. 
 De factory classes bevatten de logica die nodig is om informatie over een _Game_ om te zetten naar informatie die een speler mag zien. 
 Laat je leiden door de automatische testen...
