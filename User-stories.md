@@ -47,10 +47,10 @@
  
 | Story  ID           | 5                                                            |
 | :------------------ | :----------------------------------------------------------- |
-| Naam                | Als speler kan ik het spel effectief beginnen spelen zodra alle schepen van beide spelers op een geldige positie staan. |
+| Naam                | Als menselijke speler kan ik het spel effectief beginnen spelen zodra alle schepen van beide spelers op een geldige positie staan. |
 | Screen              | Spel pagina                                                  |
 | Type                | Frontend + Backend                                           |
-| Script              | Bij het aanmaken van een spel worden de schepen van de computerspeler automatisch op willekeurige posities in het grid van de computerspeler geplaatst. Hierbij gelden dezelfde regels / beperkingen als bij het plaatsen van schepen door een menselijke speler. Zodra alle schepen door de menselijke speler op een geldige positie zijn geplaatst, kan de speler beslissen om het spel effectief te starten. |
+| Script              | Bij het aanmaken van een spel worden de schepen van de computerspeler automatisch op willekeurige posities in het grid van de computerspeler geplaatst. Hierbij gelden dezelfde regels / beperkingen als bij het plaatsen van schepen door een menselijke speler. Vervolgens plaatst de menselijke speler zijn schepen. Zodra alle schepen door de menselijke speler op een geldige positie zijn geplaatst, kan de speler beslissen om het spel effectief te starten. |
 | Deadline            | Week 5                                                       |
 | Acceptatie criteria | - De knop om het spel te starten is enkel beschikbaar zodra alle schepen van beide spelers op een geldige positie staan.<br />- Zolang het spel niet gestart is, kunnen er geen schoten gelost worden. Als het spel gestart is kan de menselijke speler als eerste een schot lossen. |
 | Backend URL         | http://{host}:{port}/api/games/{id}/start                    |
@@ -58,7 +58,7 @@
 
 | Story  ID           | 6                                                            |
 | :------------------ | :----------------------------------------------------------- |
-| Naam                | Als speler kan ik, zodra het spel gestart is, een schot aflossen om zo proberen de schepen van mijn tegenstander tot zinken te brengen. |
+| Naam                | Als menselijke speler kan ik, zodra het spel gestart is, een schot aflossen om zo proberen de schepen van mijn tegenstander tot zinken te brengen. |
 | Screen              | Spel pagina                                                  |
 | Type                | Frontend + Backend                                           |
 | Script              | De speler selecteert een positie op het spelbord waar hij het schot wil lossen. De coördinaten van het schot worden naar de backend verstuurd, die vervolgens antwoord of het raak was of niet. Indien het schot ervoor zorgt dat het volledige schip geraakt is zal dit ook in het antwoord van de backend staan. |
