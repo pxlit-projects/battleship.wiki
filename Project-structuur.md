@@ -44,7 +44,7 @@ Hieronder vind je een overzicht van de methodes die worden uitgevoerd:
 | POST https://localhost:5001/api/games                   | CreateNewSinglePlayerGame | GameController          | Een nieuw spel aanmaken                                                                                        |
 | POST https://localhost:5001/api/games{id}/positionship  | PositionShipOnGrid        | GameController          | Een ship plaatsen op je grid                                                                                   |
 | POST https://localhost:5001/api/games/{id}/start        | StartGame                 | GameController          | Een spel starten nadat de schepen geplaatst zijn                                                               |
-| GET https://localhost:5001/api/games/{id}               | GetGameInfo               | GamesController          | Informatie over het huidige spel opvragen (= json versie van een _Battleship.Business.Models.GameInfo_ object) |
+| GET https://localhost:5001/api/games/{id}               | GetGameInfo               | GameController          | Informatie over het huidige spel opvragen (= json versie van een _Battleship.Business.Models.GameInfo_ object) |
 | POST https://localhost:5001/api/games{id}/shoot         | ShootAtOpponent           | GameController          | Een bom schieten naar de tegenstander                                                                          |
 | GET https://localhost:5001/api/home/ping                | Ping                      | HomeController           | Endpoint om te controleren of de applicatie nog draait                                                         |
 
