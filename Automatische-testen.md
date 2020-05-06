@@ -39,7 +39,7 @@ Enkele veel voorkomende oorzaken:
 * Testresultaten worden enkel doorgestuurd als je alle testen van een klasse uitvoert. Als je slechts 1 of enkele testen van een klasse uitvoert, dan wordt er niets doorgestuurd.
 * Bij de minste wijziging aan de testcode zal het je niet meer lukken om resultaten door te sturen (omdat de hash van de testcode niet meer klopt). Maak wijzigingen aan code in de testprojecten ongedaan en probeer opnieuw. 
 
-##### De testen verhinderen me om een uitbreiding te implementeren. Wat nu?
+##### FAQ: De testen verhinderen me om een uitbreiding te implementeren. Wat nu?
 
 Als je een uitbreiding implementeert, dan is het mogelijk dat er automatische testen die voordien groen waren nu opeens rood worden. 
 Het zou zelfs kunnen dat bepaalde testcode niet meer compileert. Testcode mag niet aangepast worden.
@@ -49,12 +49,12 @@ Vraag raad aan de lectoren als je geen manier kan bedenken om een uitbreiding te
 
 ## Evaluatie
 
-De automatische testen zijn er vooral om te controleren of je team de basisvereisten heeft geļmplementeerd. 
+De automatische testen zijn er vooral om te controleren of je team de basisvereisten heeft geïmplementeerd. 
 Heb je alle testen groen dan weet je dat je geslaagd zal zijn op het backend gedeelte.
 
 Uiterraard zal een groot gedeelte van de punten nog steeds afhangen van de presentatie / demo.
 Tijdens de presentatie laat je een werkende frontend zien. 
-Je toont aan dat de basisvereisten er zijn en je laat zien welke extra functionaliteiten je hebt geļmplementeerd.
+Je toont aan dat de basisvereisten er zijn en je laat zien welke extra functionaliteiten je hebt geïmplementeerd.
 
 #### Fraude
 
