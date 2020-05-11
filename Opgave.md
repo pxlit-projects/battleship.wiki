@@ -69,6 +69,8 @@ We geven enkele ideeën, maar jullie zijn zeker vrij om - in samenspraak met de 
   * Vervormde schepen toestaan: 3 punten
 * Multiplayer (2 mensen tegen elkaar): 4 punten
 * Multiplayer (met een groep tegen een AI): 6 punten
+* De applicatie hosten op een server: 1 punt
+* De applicatie inkapselen in een docker container: 2 punten
 * Eigen ideeën: te bespreken met lectoren
 
 Overleg telkens even met een vaklector voor je extra, alternatieve spelregels implementeert, zodat het duidelijk is wat de bedoeling is en jullie de juiste aanpassingen doen.
