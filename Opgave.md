@@ -1,5 +1,5 @@
 # Zeeslag
-In dit project makensdfgsdfg jullie een versie van het bekende bordspel **Zeeslag**. In dit spel is het de bedoeling om alle schepen van je tegenstander tot zinken te brengen, voordat je tegenstander dat bij jou doet.
+In dit project maken jullie een versie van het bekende bordspel **Zeeslag**. In dit spel is het de bedoeling om alle schepen van je tegenstander tot zinken te brengen, voordat je tegenstander dat bij jou doet.
 
 De regels van het spel kan je o.a. op [Wikipedia](https://nl.wikipedia.org/wiki/Zeeslag_(spel)) vinden.
 
